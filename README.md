@@ -84,14 +84,14 @@ Pi boot, NVMe or Ethernet.
 Publishing is a separate, explicit step and requires crane plus registry access:
 
 ```sh
-make release TAG=v1.14.1 REGISTRY_USERNAME=lkshrk
+make release TAG=v1.14.1 REGISTRY_USERNAME=etenzy
 ```
 
 After hardware validation, the upgrade command is:
 
 ```sh
 talosctl upgrade --nodes <node-ip> --reboot-mode powercycle \
-  --image ghcr.io/lkshrk/talos-rpi5-installer:v1.14.1
+  --image ghcr.io/etenzy/talos-rpi5-installer:v1.14.1
 ```
 
 For a fresh installation, decompress `metal-arm64.raw.zst` and flash it to the
